@@ -1,0 +1,12 @@
+{
+  "name": "brainyth-agency",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node seo-build.js && node server.js",
+    "build": "node seo-build.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
